@@ -8,7 +8,7 @@ Immich must have already scanned the picures from the same path as used in Photo
 Setup:<br>
 Modify the lines to your configuration<br>
 PP_URL = "http://<area>YOUR-PHOTOPRISM-URL:2342"<br>
-PP_TOKEN = "YOUR_PHOTOPRISM_API_TOKEN"<br><br>
+PP_TOKEN = "YOUR_PHOTOPRISM_API_TOKEN" form Settings > Account > Apps and Devices <br><br>
 
 IMMICH_URL = "http://<area>YOUR-IMMICH-URL:2283"<br>
-IMMICH_API_KEY = "YOUR_IMMICH_API_KEY"<br>
+IMMICH_API_KEY = "YOUR_IMMICH_API_KEY" from Account Settings > API Keys 
